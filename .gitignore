@@ -1,0 +1,11 @@
+/desc/
+/name/
+/tags/
+/url/
+/files/*.md
+/files/*.txt
+/files/assets/hero.png
+*.zip
+*.rar
+.env
+.env.*
